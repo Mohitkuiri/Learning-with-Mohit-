@@ -1,0 +1,6 @@
+{
+  "name": "Learning with Mohit",
+  "description": "West Bengal Board Class 10 (মাধ্যমিক ২০২৭) AI Learning Platform with subject-wise mock tests, AI live teacher with High Thinking mode, notes, formula bank, and exam suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
